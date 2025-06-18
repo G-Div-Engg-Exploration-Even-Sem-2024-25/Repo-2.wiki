@@ -13,5 +13,4 @@ Added led light, cooling fan ,light and Chair
 
 # Bill of materials
 ![image](https://github.com/user-attachments/assets/5ad79eb3-2f03-4eee-babb-11b0385dd74f)
-![image](https://github.com/user-attachments/assets/deb6a6d7-2942-4507-9f85-df9cd99f001a)
 
