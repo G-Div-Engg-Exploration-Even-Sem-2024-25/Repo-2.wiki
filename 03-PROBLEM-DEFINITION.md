@@ -192,18 +192,16 @@ Design a semi-automatic study table that ensures an efficient, organized, and hy
 
 ### **1.4 Identify constraints**
 
-# Machine & Table Objectives
+## Identified Constraints
 
-| Sl.No | Objective |
-|-------|-----------|
-| 1     | Machine should be Semi-automatic. |
-| 2     | Machine should provide an efficient, organized, and hygienic workspace. |
-| 3     | Machine should be portable. |
-| 4     | Machine should be user-friendly. |
-| 5     | Table should have storage (Drawers, shelves). |
-| 6     | The table should consume low power for efficiency. |
-| 7     | Motion sensors should improve the workspace. |
-| 8     | The table should have a battery indicator. |
+| Sl. No | Constraint Description                               |
+|--------|------------------------------------------------------|
+| 3      | Cost should be within Rs 4000                        |
+| 5      | Machine should be user-friendly                     |
+| 6      | Maximum weight of the machine should be < 5 KG       |
+| 7      | Should support multiple users (shared table)         |
+| 14     | Should have a built-in whiteboard or writing pad     |
+| 17     | Should work continuously for at least 3 hours        |
 
 ### Problem Definition Version 1.2:
 Design a semi-automatic study table that ensures an efficient, organized, and hygienic workspace. It should be portable, user-friendly, and equipped with storage options like drawers and shelves. The table should consume low power for efficiency and may include motion sensors and a battery indicator to enhance usability.Additionally, the study table must be lightweight with a total weight of less than 5 kg, should not exceed 6 cubic feet in volume, and should cost no more than ₹4000. The materials used should be affordable and suitable for easy portability and compact design.
