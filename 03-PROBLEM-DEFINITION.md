@@ -220,5 +220,5 @@ Design a semi-automatic study table that ensures an efficient, organized, and hy
 | 5     | The table should have an emergency SOS functionality. |
 | 6     | The table should include a pen holder. |
 
-### **Problem Definition Version 1.2:**
+### **Problem Definition Version 1.3:**
 Design a semi-automatic study table that ensures an efficient, organized, and hygienic workspace. It should be portable, user-friendly, and equipped with storage options like drawers and shelves. The table should consume low power for efficiency and may include motion sensors and a battery indicator to enhance usability.Additionally, the study table must be lightweight with a total weight of less than 5 kg, should not exceed 6 cubic feet in volume, and should cost no more than ₹4000. The materials used should be affordable and suitable for easy portability and compact design. In addition to these design constraints, the table should also provide functional features such as a USB/power indicator, smart LED lighting system, a study timer, a clock display, an SOS alert system for emergencies, and a writing pad for convenience. These features aim to enhance the usability, safety, and multifunctionality of the workspace, making it ideal for modern students or remote professionals.
